@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7fa">
+  <title>پنل مدیریت | TRUST STORE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="TRUST STORE">
+        <span class="brand-mark">T</span>
+        <span><b>TRUST</b><small>STORE · مدیریت فروشگاه</small></span>
+      </a>
+      <div class="side-label">منوی اصلی</div>
+      <nav class="nav">
+        <button class="nav-link active" data-view="dashboard"><span class="nav-icon">⌂</span> پیشخوان</button>
+        <button class="nav-link" data-view="products"><span class="nav-icon">▦</span> محصولات <em>۴۰۰</em></button>
+        <button class="nav-link" data-view="orders"><span class="nav-icon">▤</span> سفارش‌ها <em class="pink-count">۸</em></button>
+        <button class="nav-link" data-view="customers"><span class="nav-icon">♙</span> مشتریان</button>
+        <button class="nav-link" data-view="discounts"><span class="nav-icon">％</span> کدهای تخفیف</button>
+        <button class="nav-link" data-view="banners"><span class="nav-icon">▧</span> بنرهای صفحه اصلی</button>
+      </nav>
+      <div class="side-label second-label">تنظیمات فروشگاه</div>
+      <nav class="nav">
+        <button class="nav-link" data-view="payments"><span class="nav-icon">▣</span> اطلاعات پرداخت</button>
+        <button class="nav-link" data-view="appearance"><span class="nav-icon">◐</span> ظاهر فروشگاه</button>
+        <button class="nav-link" data-view="settings"><span class="nav-icon">⚙</span> تنظیمات</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card"><span class="help-spark">✦</span><b>همه‌چیز مرتب است؟</b><p>فروشگاهت را از همین‌جا مدیریت کن.</p></div>
+        <div class="admin-mini"><div class="avatar">ر</div><div><b>مدیر فروشگاه</b><small>دسترسی اصلی</small></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuToggle" aria-label="باز کردن منو">☰</button>
+        <div class="breadcrumb"><span>فروشگاه</span><i>/</i><b id="pageName">پیشخوان</b></div>
+        <div class="top-actions">
+          <button class="icon-btn" title="اعلان‌ها">♧<span class="notification-dot"></span></button>
+          <a class="store-link" href="#" onclick="return false">مشاهده فروشگاه <span>↗</span></a>
+        </div>
+      </header>
+
+      <section class="page-content">
+        <div class="welcome-row">
+          <div><div class="eyebrow">چه خبر از فروشگاه؟ <span>✦</span></div><h1 id="pageTitle">سلام، روزت بخیر! <span>🌷</span></h1><p class="muted" id="pageSubtitle">اینجا نمای کلی فروشگاهت را می‌بینی.</p></div>
+          <div class="date-chip"><span>▦</span> امروز، ۹ دی ۱۴۰۵</div>
+        </div>
+
+        <section class="stats-grid" aria-label="آمار فروشگاه">
+          <article class="stat-card"><div class="stat-top"><span>فروش کل</span><span class="stat-icon rose">↗</span></div><strong>۲۴,۸۵۰,۰۰۰ <small>تومان</small></strong><div class="stat-foot"><span class="trend">↑ ۱۲٪</span><span>نسبت به ماه قبل</span></div><div class="sparkline rose-line"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="stat-card"><div class="stat-top"><span>سفارش‌های ثبت‌شده</span><span class="stat-icon lilac">▤</span></div><strong>۱۲۸ <small>سفارش</small></strong><div class="stat-foot"><span class="trend">↑ ۸٪</span><span>نسبت به ماه قبل</span></div><div class="sparkline lilac-line"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="stat-card"><div class="stat-top"><span>در انتظار بررسی</span><span class="stat-icon peach">◷</span></div><strong>۸ <small>سفارش</small></strong><div class="stat-foot"><span class="attention">نیازمند رسیدگی</span><span>پرداخت مشتری</span></div><div class="sparkline peach-line"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="stat-card"><div class="stat-top"><span>تعداد مشتریان</span><span class="stat-icon mint">♙</span></div><strong>۹۶۴ <small>نفر</small></strong><div class="stat-foot"><span class="trend">↑ ۱۸٪</span><span>نسبت به ماه قبل</span></div><div class="sparkline mint-line"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+        </section>
+
+        <section class="content-grid">
+          <article class="panel sales-panel">
+            <div class="panel-heading"><div><h2>گزارش فروش</h2><p>روند فروش در روزهای اخیر</p></div><button class="select-lite">۷ روز گذشته⌄</button></div>
+            <div class="chart-summary"><b>۸,۴۵۰,۰۰۰ <small>تومان</small></b><span class="trend">↑ ۹.۶٪</span></div>
+            <div class="chart">
+              <div class="y-labels"><span>۱۰م</span><span>۷.۵م</span><span>۵م</span><span>۲.۵م</span><span>۰</span></div>
+              <div class="chart-area">
+                <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div>
+                <svg viewBox="0 0 640 190" preserveAspectRatio="none" role="img" aria-label="نمودار نمونه فروش هفتگی"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ec7da7" stop-opacity=".24"/><stop offset="1" stop-color="#ec7da7" stop-opacity="0"/></linearGradient></defs><path d="M0 145 C35 132 55 142 90 112 S145 125 180 92 S235 105 270 82 S325 96 360 65 S415 82 450 54 S510 72 545 36 S600 48 640 18 L640 190 L0 190Z" fill="url(#fill)"/><path d="M0 145 C35 132 55 142 90 112 S145 125 180 92 S235 105 270 82 S325 96 360 65 S415 82 450 54 S510 72 545 36 S600 48 640 18" fill="none" stroke="#df6f9b" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linecap="round"/></svg>
+                <div class="x-labels"><span>۳ دی</span><span>۴ دی</span><span>۵ دی</span><span>۶ دی</span><span>۷ دی</span><span>۸ دی</span><span>۹ دی</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel quick-panel">
+            <div class="panel-heading"><div><h2>دسترسی سریع</h2><p>کارهای پرکاربرد فروشگاه</p></div><span class="more">•••</span></div>
+            <button class="quick-action" data-view="products"><span class="quick-icon pink-bg">＋</span><span><b>افزودن محصول</b><small>ثبت محصول جدید در فروشگاه</small></span><i>←</i></button>
+            <button class="quick-action" data-view="orders"><span class="quick-icon lilac-bg">▤</span><span><b>بررسی سفارش‌ها</b><small>مدیریت سفارش‌های مشتریان</small></span><i>←</i></button>
+            <button class="quick-action" data-view="banners"><span class="quick-icon peach-bg">▧</span><span><b>مدیریت بنرها</b><small>تغییر اسلایدر صفحه اصلی</small></span><i>←</i></button>
+            <button class="quick-action" data-view="appearance"><span class="quick-icon mint-bg">◐</span><span><b>شخصی‌سازی ظاهر</b><small>رنگ‌بندی فروشگاه</small></span><i>←</i></button>
+          </article>
+        </section>
+
+        <section class="panel orders-panel">
+          <div class="panel-heading"><div><h2>آخرین سفارش‌ها</h2><p>آخرین فعالیت مشتریان فروشگاه</p></div><button class="text-btn" data-view="orders">مشاهده همه سفارش‌ها ←</button></div>
+          <div class="table-wrap"><table><thead><tr><th>شماره سفارش</th><th>مشتری</th><th>تاریخ</th><th>مبلغ کل</th><th>وضعیت</th><th></th></tr></thead><tbody>
+            <tr><td class="order-id">#TR-0128</td><td><span class="customer"><span class="customer-avatar a1">م</span> مریم احمدی</span></td><td>۹ دی ۱۴۰۵</td><td>۱,۲۸۰,۰۰۰ تومان</td><td><span class="status waiting">در انتظار بررسی</span></td><td><button class="row-more" aria-label="جزئیات">•••</button></td></tr>
+            <tr><td class="order-id">#TR-0127</td><td><span class="customer"><span class="customer-avatar a2">س</span> سارا محمدی</span></td><td>۸ دی ۱۴۰۵</td><td>۸۹۰,۰۰۰ تومان</td><td><span class="status preparing">در حال آماده‌سازی</span></td><td><button class="row-more" aria-label="جزئیات">•••</button></td></tr>
+            <tr><td class="order-id">#TR-0126</td><td><span class="customer"><span class="customer-avatar a3">ن</span> نازنین کریمی</span></td><td>۸ دی ۱۴۰۵</td><td>۲,۴۵۰,۰۰۰ تومان</td><td><span class="status sent">ارسال شده</span></td><td><button class="row-more" aria-label="جزئیات">•••</button></td></tr>
+            <tr><td class="order-id">#TR-0125</td><td><span class="customer"><span class="customer-avatar a4">ف</span> فاطمه رضایی</span></td><td>۷ دی ۱۴۰۵</td><td>۶۷۰,۰۰۰ تومان</td><td><span class="status delivered">تحویل داده شد</span></td><td><button class="row-more" aria-label="جزئیات">•••</button></td></tr>
+          </tbody></table></div>
+        </section>
+        <footer class="footer">ساخته‌شده با عشق برای <b>TRUST STORE</b> <span>✿</span><small>پیش‌نمایش رابط کاربری · اطلاعات نمونه</small></footer>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
